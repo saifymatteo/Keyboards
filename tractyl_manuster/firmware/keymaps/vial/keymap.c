@@ -61,7 +61,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] =                    
          KC_APP, KC_Z, KC_X, KC_C, KC_D, KC_V, KC_K, KC_H, KC_COMM, KC_DOT, KC_SLSH, PDF(1), //
          ALT_GUI_KC, KC_LCTL, KC_LGUI, KC_HOME, KC_END, ZOOM_KC,                            //
          KC_LSFT, KC_SPC, RSFT_T(KC_SPC),                                                   //
-         KC_ENT, KC_LALT, RALT_T(KC_ENT), TT(2), TT(3), TT(3), TT(2)                        //
+         KC_ENT, KC_LALT, RALT_T(KC_ENT), MO(2), MO(3), MO(3), MO(2)                        //
          ),
      [1] = LAYOUT_with_encoder(                                                                                      //
          KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, //
